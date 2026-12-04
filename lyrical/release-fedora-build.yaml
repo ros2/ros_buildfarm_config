@@ -195,6 +195,8 @@ targets:
   fedora:
     '43':
       x86_64:
+    '45':
+      x86_64:
 type: release-build
 upload_credential_id: jenkins-agent
 upload_host: repo.ros2.org
