@@ -1,0 +1,21 @@
+%YAML 1.1
+# ROS buildfarm source-build file
+---
+build_tool: colcon
+jenkins_commit_job_priority: 50
+jenkins_job_timeout: 120
+notifications:
+  committers: false
+  maintainers: false
+repository_whitelist:
+- ament_package
+targets:
+  windows:
+    ltsc2025:
+      amd64:
+test_commits:
+  default: true
+test_pull_requests:
+  default: false
+type: source-build
+version: 2
