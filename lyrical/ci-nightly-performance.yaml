@@ -68,6 +68,7 @@ repositories:
     -----END PGP PUBLIC KEY BLOCK-----
   urls:
   - http://repo.ros2.org/ubuntu/testing
+single_stage: true
 targets:
   ubuntu:
     resolute:
