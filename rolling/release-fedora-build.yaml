@@ -99,7 +99,7 @@ package_dependency_behavior:
   include_test_dependencies: false
   run_package_tests: false
 package_ignore_list:
-- int2dds  # Build fails on Fedora, blocks rmw_implementaiton
+- int2dds  # Build fails, blocks rmw_implementaiton
 - rmw_connextdds  # No RPM package for Connext
 - rmw_connextdds_common  # No RPM package for Connext
 - rosidlcpp_generator_c  # Build fails on RHEL

@@ -82,6 +82,7 @@ package_ignore_list:
 - connext_cmake_module  # No RPM package for Connext
 - demo_nodes_cpp_native_gurumdds  # No RPM package for GurumDDS
 - gurumdds_cmake_module  # No RPM package for GurumDDS
+- int2dds  # Build fails, blocks rmw_implementaiton
 - rmw_connext_cpp  # No RPM package for Connext
 - rmw_connext_dynamic_cpp  # No RPM package for Connext
 - rmw_connext_shared_cpp  # No RPM package for Connext
