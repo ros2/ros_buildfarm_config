@@ -101,6 +101,7 @@ package_dependency_behavior:
 package_ignore_list:
 - rmw_connextdds  # No RPM package for Connext
 - rmw_connextdds_common  # No RPM package for Connext
+- rmw_int2dds_cpp  # Build fails, blocks rmw_implementaiton
 - rosidlcpp_generator_c  # Build fails on RHEL
 - rosidlcpp_generator_cpp  # Build fails on RHEL
 - rosidlcpp_generator_core  # Build fails on RHEL

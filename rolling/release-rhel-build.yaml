@@ -91,6 +91,7 @@ package_ignore_list:
 - rmw_gurumdds_cpp  # No RPM package for GurumDDS
 - rmw_gurumdds_shared_cpp  # No RPM package for GurumDDS
 - rmw_gurumdds_static_cpp  # No RPM package for GurumDDS
+- rmw_int2dds_cpp  # Build fails, blocks rmw_implementaiton
 - rosidl_typesupport_connext_c  # No RPM package for Connext
 - rosidl_typesupport_connext_cpp  # No RPM package for Connext
 - rosidl_typesupport_gurumdds_c  # No RPM package for GurumDDS
